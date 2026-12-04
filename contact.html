@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jesus Love You 諮商｜聯絡我們</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Jesus Love You 諮商<span>.</span></a>
+    <nav aria-label="主要導覽">
+      <a href="index.html">首頁</a><a href="about.html">關於我們</a><a class="active" href="contact.html">聯絡我們</a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">CONTACT</p>
+      <h1>聯絡我們</h1>
+      <p>如果你想預約交流或先詢問服務內容，歡迎留下訊息，我們會再與你聯繫。</p>
+    </section>
+    <section class="contact-wrap section">
+      <div class="contact-info">
+        <p class="eyebrow">SAY HELLO</p>
+        <h2>願意聽聽<br>你的故事。</h2>
+        <p>請填寫右側表單，留下方便聯絡的方式與想詢問的內容。</p>
+        <div class="contact-note"><strong>小提醒</strong><br>請確認 Email 正確，方便後續聯絡。</div>
+      </div>
+      <form id="contact-form" class="contact-form">
+        <label for="name">姓名 <span>*</span></label>
+        <input id="name" name="name" type="text" placeholder="請輸入姓名" required maxlength="80">
+        <label for="email">Email <span>*</span></label>
+        <input id="email" name="email" type="email" placeholder="name@example.com" required maxlength="120">
+        <label for="message">聯絡事項 <span>*</span></label>
+        <textarea id="message" name="message" rows="6" placeholder="請輸入想詢問的內容" required maxlength="3000"></textarea>
+        <button class="button primary submit" type="submit">送出留言 <span aria-hidden="true">→</span></button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite">你的資料僅供聯絡用途；請避免在表單中填寫高度私密或緊急危機內容。</p>
+      </form>
+    </section>
+  </main>
+  <footer><span>© <span data-year></span> 品牌名稱. All rights reserved.</span><span>Jesus Love You｜願愛與平安陪伴你。</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
