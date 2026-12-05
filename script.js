@@ -6,7 +6,7 @@ if (form) {
     event.preventDefault();
     const status = document.getElementById("form-status");
     const button = form.querySelector("button[type='submit']");
-    const endpoint = "https://script.google.com/macros/s/...";
+    const endpoint = "https://script.google.com/macros/s/AKfycbx6lBucGbL0yyQboeNTjgzIFqT4rx75VJqJmUsnO5agQmnGYwM4bvB65VgD5wrNr0vl/exec";
     if (endpoint.startsWith("請將")) {
       status.textContent = "網站表單版面已完成。完成 Apps Script 部署後，將部署網址填入 script.js 即可正式收件。";
       status.className = "form-status error";
